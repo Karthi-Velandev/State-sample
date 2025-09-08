@@ -1,0 +1,89 @@
+/* Full-screen gradient background */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Login container using flex + column */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;           /* automatic spacing between inputs, button, message */
+  width: 820px;
+  padding: 50px 40px;
+
+  /* Gradient background for color */
+  background: linear-gradient(135deg, #ec1919cd, #d84e04);
+  border-radius: 20px;
+
+  /* Soft shadow */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+  /* Optional border highlight */
+  border: 2px solid rgba(255, 255, 255, 0.2);
+
+  text-align: center;
+  color: #fff;  /* makes text readable */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for a subtle pop */
+.login-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+
+/* Hover effect */
+.login-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+/* Header */
+.login-container h2 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px; /* small extra spacing above inputs */
+}
+
+/* Inputs */
+.login-container input {
+  width: 90%;
+  padding: 18px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+
+/* Button */
+.login-container button {
+  width: 60%;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-container button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Message */
+.login-container p {
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+}
